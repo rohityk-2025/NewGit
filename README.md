@@ -1,8 +1,8 @@
 # 🌞 Enhanced Solar Dryer: Design Optimization & Efficiency Improvement
 
 > **Advanced Engineering Project** | Simulation & Design-Driven Development | Published Research
+![solar 111](https://github.com/user-attachments/assets/43cd733e-a7a8-4b71-9be6-d3fe29648798)
 
-![WhatsApp Image 2023-03-20 at 6 26 55 PM (1)](https://github.com/user-attachments/assets/1eb25e3e-d803-419d-9379-346504d7feef)
 
 
 ## 📋 Project Overview
