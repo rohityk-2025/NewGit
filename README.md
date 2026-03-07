@@ -88,11 +88,11 @@ Traditional solar dryers face critical challenges:
 ## 📈 Performance Results
 
 ### Efficiency Improvements
-```
-<img width="816" height="441" alt="image" src="https://github.com/user-attachments/assets/182aea37-cf7a-4dd4-808a-b724bb2dac79" />
+<img width="816" height="441" alt="image" src="https://github.com/user-attachments/assets/4f79a45f-02e6-4a7b-828a-3065fc76eae8" />
 
 
-```
+
+
 
 
 
@@ -195,30 +195,13 @@ solar-dryer-optimization/
 
 ---
 
-## 🤝 Contributing
-
-This is a research project. For inquiries about methodology, data sharing, or collaboration:
-
-1. **Review the research paper:** 
-2. **Contact:** rohityk.2024@gmail.com
-3. **GitHub Issues:** For technical discussions
-
-### Academic Use
-Please cite this work if using in your research:
-
-
-
----
-
-
-
 ## 🙋 FAQ
 
 **Q: Can this design be commercialized?**
 A: Yes! The optimized design has been validated for both domestic and small commercial scales. Contact for licensing inquiries.
 
 **Q: What are the material costs?**
-A: Cost analysis available in the technical report. Material costs remain competitive with conventional dryers while offering 10 - 15% efficiency improvement.
+A:  Material costs remain competitive with conventional dryers while offering 10 - 15% efficiency improvement.
 
 
 
