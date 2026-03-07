@@ -2,9 +2,8 @@
 
 > **Advanced Engineering Project** | Simulation & Design-Driven Development | Published Research
 
-![Solar Dryer](https://via.placeholder.com/800x400?text=Solar+Dryer+Engineering+Project) <!-- Replace with actual project image -->
+![WhatsApp Image 2023-03-20 at 6 26 55 PM (1)](https://github.com/user-attachments/assets/1eb25e3e-d803-419d-9379-346504d7feef)
 
----
 
 ## 📋 Project Overview
 
@@ -80,11 +79,9 @@ Traditional solar dryers face critical challenges:
 
 | Software | Application |
 |----------|------------|
-| **ANSYS FLUENT** / **OpenFOAM** | CFD simulation & airflow analysis |
-| **COMSOL Multiphysics** | Coupled thermal-fluid dynamics |
-| **SolidWorks** / **Fusion 360** | 3D geometric design & modeling |
-| **MATLAB/Python** | Data analysis & optimization algorithms |
-| **Thermodynamic Modeling** | Efficiency calculations |
+| **ANSYS| CFD simulation & airflow analysis |
+| **AutoCad**  | 3D geometric design & modeling 
+
 
 ---
 
@@ -92,34 +89,26 @@ Traditional solar dryers face critical challenges:
 
 ### Efficiency Improvements
 ```
-┌─────────────────────────────────────┐
-│ PERFORMANCE METRICS                 │
-├─────────────────────────────────────┤
-│ Thermal Efficiency: [X]% → [Y]%     │
-│ Drying Time Reduction: [X]%         │
-│ Temperature Uniformity: [X]%        │
-│ Energy Utilization: [X]% → [Y]%     │
-│ Operating Cost Reduction: [X]%      │
-└─────────────────────────────────────┘
+<img width="816" height="441" alt="image" src="https://github.com/user-attachments/assets/182aea37-cf7a-4dd4-808a-b724bb2dac79" />
+
+
 ```
 
-### Validation Data
-- **Simulation vs. Theoretical:** [X% variance]
-- **Scalability Factor:** [Design applicable for X to Y kg/batch]
 
----
 
 ## 📚 Research Publication
 
 This research has been documented and published:
 
-- **Paper Title:** *[Your Paper Title]*
-- **Journal/Conference:** [Journal Name / Conference Name]
-- **Publication Date:** [Month, Year]
-- **DOI:** [Link to DOI]
-- **Authors:** [Your Name, Co-authors]
+- **Paper Title:** *Modification of solar drying machine to increase the efficiency
+*
+- **Journal/Conference:** INTERNATIONAL JOURNAL OF NOVEL RESEARCH AND DEVELOPMENT
 
-📖 **Read the full paper:** [Link to publication]
+- **Publication Date:** Published in Volume 8 Issue 4, April-2023, 11-04-2023
+
+- **Authors:** Rohit Yashawant Kavathekar 
+
+
 
 ---
 
@@ -162,23 +151,7 @@ solar-dryer-optimization/
 - ANSYS Fluent(for CFD simulations)
 - CAD software ( AutoCAD)
 
-### Running Simulations
-```bash
-# Data analysis and visualization
-python scripts/data_analysis.py
 
-# Generate performance plots
-python scripts/plotting.py
-
-# (For MATLAB optimization scripts)
-# matlab scripts/optimization_algorithm.m
-```
-
-### Viewing Design Files
-- Open `.SLDPRT` and `.SLDASM` files in SolidWorks or Fusion 360
-- Technical drawings available in `/design/technical_drawings/`
-
----
 
 ## 📊 Key Findings & Insights
 
@@ -188,19 +161,8 @@ python scripts/plotting.py
 3. **Insulation Placement** significantly affects heat loss; strategic placement reduces losses by ~[X]%
 4. **Scalability** - Design modifications scale effectively from 10kg to 50kg+ batch capacities
 
-### Innovation Highlights
-- 🔹 First application of [specific technique] to solar dryer design
-- 🔹 Novel [thermal/geometric] optimization approach achieving [X]% improvement
-- 🔹 Validated through both simulation and [experimental data if available]
-
----
-
 ## 📖 Technical Documentation
 
-### Detailed Documentation
-- **[Design Specifications](docs/design_specifications.md)** - Complete technical specs
-- **[Technical Report](docs/technical_report.pdf)** - In-depth analysis and methodology
-- **[Research Paper](docs/research_paper.pdf)** - Peer-reviewed publication
 
 ### CFD Methodology
 - Mesh independence study and validation
@@ -212,13 +174,8 @@ python scripts/plotting.py
 
 ## 🔍 Comparison: Original vs. Optimized Design
 
-| Aspect | Original Design | Optimized Design | Improvement |
-|--------|-----------------|------------------|------------|
-| **Thermal Efficiency** | [X]% | [Y]% | ↑ [Z]% |
-| **Drying Time** | [X] hrs | [Y] hrs | ↓ [Z]% |
-| **Temperature Uniformity** | [X]°C variance | [Y]°C variance | ↓ [Z]% |
-| **Material Cost** | [X] | [Y] | ±[Z]% |
-| **Heat Loss (Insulation)** | [X]% | [Y]% | ↓ [Z]% |
+<img width="816" height="441" alt="image" src="https://github.com/user-attachments/assets/4f79a45f-02e6-4a7b-828a-3065fc76eae8" />
+
 
 ---
 
@@ -242,30 +199,18 @@ python scripts/plotting.py
 
 This is a research project. For inquiries about methodology, data sharing, or collaboration:
 
-1. **Review the research paper:** [Link]
-2. **Contact:** [Your Email]
+1. **Review the research paper:** 
+2. **Contact:** rohityk.2024@gmail.com
 3. **GitHub Issues:** For technical discussions
 
 ### Academic Use
 Please cite this work if using in your research:
 
-```bibtex
-@article{[YourLastName][Year],
-  title={Enhanced Solar Dryer: Design Optimization and Efficiency Improvement},
-  author={[Your Name], [Co-authors]},
-  journal={[Journal Name]},
-  year={[Year]},
-  doi={[DOI]}
-}
-```
+
 
 ---
 
-## 📄 License
 
-This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
-
----
 
 ## 🙋 FAQ
 
@@ -273,31 +218,10 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 A: Yes! The optimized design has been validated for both domestic and small commercial scales. Contact for licensing inquiries.
 
 **Q: What are the material costs?**
-A: Cost analysis available in the technical report. Material costs remain competitive with conventional dryers while offering [X]% efficiency improvement.
+A: Cost analysis available in the technical report. Material costs remain competitive with conventional dryers while offering 10 - 15% efficiency improvement.
 
-**Q: Is experimental validation available?**
-A: Yes! Simulation results are validated against [theoretical calculations / test data]. See [results folder] for detailed comparison.
 
----
 
-## 📞 Contact & Support
-
-- **Author:** [Your Name]
-- **Email:** [your.email@domain.com]
-- **LinkedIn:** [Your LinkedIn Profile]
-- **GitHub:** [@rohityk-2025](https://github.com/rohityk-2025)
-
----
-
-## 🌟 Acknowledgments
-
-Special thanks to:
-- [University/Research Organization] for resources and support
-- [Advisors/Mentors]
-- [Collaborators]
-- Open-source communities for simulation tools
-
----
 
 <p align="center">
   <strong>⭐ If this project helps you, please consider giving it a star! ⭐</strong>
